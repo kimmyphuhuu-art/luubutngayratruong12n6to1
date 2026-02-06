@@ -1,0 +1,136 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* NỀN TRANG */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #fde2e4, #e2f0fb);
+}
+
+/* HEADER */
+header{
+    background-color: #ffffffcc;
+    text-align: center;
+    padding: 25px 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+header h1{
+    color: #d35400;
+    margin-bottom: 8px;
+}
+
+header p{
+    color: #555;
+    font-size: 18px;
+}
+
+/* NAV */
+nav{
+    background-color: #ffffffcc;
+    text-align: center;
+    padding: 12px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav a{
+    text-decoration: none;
+    color: #d35400;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #000;
+}
+
+/* KHỐI NỘI DUNG */
+.kyniem{
+    width: 85%;
+    margin: 40px auto;
+    background-color: #ffffffdd;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+}
+
+.kyniem h2{
+    text-align: center;
+    color: #d35400;
+    margin-bottom: 25px;
+}
+
+/* VIDEO TRÊN */
+.video-box{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.video-box video{
+    width: 70%;
+    max-width: 650px;
+    border-radius: 12px;
+    border: 4px solid #d35400;
+    margin-bottom: 15px;
+}
+
+/* HỘP NỘI DUNG */
+.box{
+    margin: 30px 0;
+    text-align: center;
+}
+
+.box img{
+    width: 60%;
+    max-width: 500px;
+    border-radius: 12px;
+    border: 4px solid #d35400;
+    margin-bottom: 15px;
+}
+
+/* VIDEO + HÌNH SONG SONG */
+.media-row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.media-row video,
+.media-row img{
+    width: 45%;
+    max-width: 420px;
+    border-radius: 12px;
+    border: 4px solid #d35400;
+}
+
+/* ĐOẠN CHỮ */
+.text{
+    font-size: 19px;
+    color: #333;
+    line-height: 1.7;
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* FOOTER */
+.footer{
+    background-color: #ffffffcc;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 40px;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+}
+
+.footer p{
+    color: #555;
+    font-size: 16px;
+}
